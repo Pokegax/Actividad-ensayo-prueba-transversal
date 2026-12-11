@@ -46,8 +46,7 @@ def busqueda_precio(p_min, p_max, paquetes, oferta):
 
     if len(resultados) == 0:
         print("No hay paquetes en ese rango de precios.")
-    else:
-        # Se ordena por el nombre (lo que está antes del último '--')
+    else:
         resultados.sort(key=lambda item: item.rsplit("--", 1)[0].lower())
         for item in resultados:
             print(item)
